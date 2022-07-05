@@ -1,7 +1,7 @@
 ---
 Two installation methods are provided: Docker and an installer script. The two installation options can be downloaded [on the project releases page](https://github.com/nyph-infosec/daggerboard/releases). For manual installation steps, see the section **Manual Install**.
 
-##### Option 1 - Installer Script
+##### Installer Script
 1. Make the .bin executable
 ```
 chmod +x DaggerBoard_Installer.bin
@@ -16,7 +16,7 @@ Note: You will be prompted to enter an admin password and IP address of the serv
 3. Reboot the server
 
 
-##### Option 2 - Docker
+##### Docker
 1. Load the package into Docker
 
 
