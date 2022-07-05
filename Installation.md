@@ -28,3 +28,30 @@ sudo docker load --input daggerboard_docker_image.tar
 ```
 sudo docker run -p443:443 -d -v dagger-vol:/var/lib/mysql daggerboard:version1
 ```
+
+#### Manual Install Steps
+---
+To install DaggerBoard on an OS that is not supported, you must ensure that you have the necessary OS dependencies prior to running steps outlined in the installer script.
+
+Install the OS equivalent of the following on your system:
+   ```
+    python3-pip
+    python3-django
+    apache2-bin
+    apache2-data
+    apache2-utils
+    apache2
+    libapache2-mod-wsgi-py3
+    wget
+    vim
+    cron
+    mariadb-server
+    libmariadb-dev
+    libmariadb3
+    libmariadbclient-dev
+    libsasl2-dev
+    redis
+    curl
+    libsasl2-dev
+    libldap2-dev
+   ```
