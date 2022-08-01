@@ -29,3 +29,19 @@ Please change the password in the DaggerBoard Admin panel.
          * Populate the Daggerboard database.
          * User is prompted on successful upload.
 
+---
+### Implementing LDAP Authentication 
+
+Daggerboard supports the option to implement LDAP by adding your LDAP configuration within the daggerboard admin panel. Under _authentication and authorization_ you will need to provide the following values that are related to your LDAP environment:
+
+
+```
+SERVER URI	         Server URI should begin with ldap:// or ldaps://
+BIND DN	                 Location of the authorized account in the LDAP directory tree
+BIND PASSWORD	         The password to be used with the BIND DN
+USER SEARCH	         Object that will locate a user in the directory.
+GROUP SEARCH	         Object that finds all LDAP groups that users might belong to.
+AUTH LDAP GROUP TYPE	 Instance describing the type of group returned by GROUP SEARCH.
+AUTH LDAP REQUIRE GROUP	 The distinguished name of a group; authentication will fail for any user that does not belong to this group.
+``` 
+
