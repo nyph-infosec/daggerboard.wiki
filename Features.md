@@ -1,5 +1,3 @@
-### Features and to-do
-
 #### Features:
 - [x] Installer - Docker Image
 - [x] Installer - Installer Script
