@@ -1,4 +1,4 @@
-#### Features:
+#### Features
 - [x] Installer - Docker Image
 - [x] Installer - Installer Script
 - [x] Authentication - Local Authentication and RBAC Support
@@ -13,7 +13,7 @@
 - [x] UI - Provide admin interface for technical configurations (add users, RBAC, LDAP, modify data) 
 - [x] Reporting - Export CSV reports for a given SBOM or vendor 
 
-#### To-do:
+#### To-do
 - [ ] Analysis - Addition checks for vulnerability relevance and scoring
 - [ ] Processing - Switch from NVD data feeds to API
 - [ ] Processing - Daggerboard API
